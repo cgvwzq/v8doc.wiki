@@ -1,3 +1,4 @@
+# V8 main concepts
 V8 is the Javascript engine used by Chromium unlike Chakra (IE's JScript interpreter), SpiderMonkey (Firefox's one) or JavaScriptCore (aka Nitro, for Safari). V8 is a Javascript virtual machine using JIT compilation to produce native code.
 
 Right now, there are several compilers:
