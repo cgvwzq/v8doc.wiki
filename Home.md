@@ -3,7 +3,7 @@ I will try to organize a bunch of information and resources that helps to ~~unde
 ## Index 
 * [Chromium overview](https://github.com/cgvwzq/v8doc/wiki/Chromium-overview)
 * [V8 main concepts](https://github.com/cgvwzq/v8doc/wiki/V8-main-concepts)
-* [A ~~cached~~ compilation journey](https://github.com/cgvwzq/v8doc/wiki/A-~~cached~~-compilation-journey)
+* [A ~~cached~~ compilation journey](https://github.com/cgvwzq/v8doc/wiki/A-cached-compilation-journey)
 * [MUST read links](https://github.com/cgvwzq/v8doc/wiki/MUST-read-links)
 
 ## Thanks to
