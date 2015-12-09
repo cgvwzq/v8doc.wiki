@@ -38,7 +38,7 @@ The two classes in Chromium that represents the abstractions for the various pro
 
 ## References
 
-* [https://www.chromium.org/developers/design-documents/multi-process-architecture](Multi-process architecture)
-* [https://www.chromium.org/developers/design-documents/displaying-a-web-page-in-chrome](How Chromium displays web pages)
-* [https://www.chromium.org/developers/design-documents/inter-process-communication](Chromium's IPC system)
-* [https://www.chromium.org/developers/design-documents/process-models](Process models!!!)
+* [Multi-process architecture](https://www.chromium.org/developers/design-documents/multi-process-architecture)
+* [How Chromium displays web pages](https://www.chromium.org/developers/design-documents/displaying-a-web-page-in-chrome)
+* [Chromium's IPC system](https://www.chromium.org/developers/design-documents/inter-process-communication)
+* [Process models](https://www.chromium.org/developers/design-documents/process-models)
