@@ -1,8 +1,4 @@
-# V8 Internals
-
-I will try to organize a bunch of information and resources that helps to ~~understand~~ start with V8. This is a **WIP**, so you are welcome to give any feedback/correct any error. Note that both Chromium and V8 are on working projects, and major changes could noccur eventually making parts of this document irrelevant, though I will try to maintain it updated.
-
-## Chromium overview
+# Chromium overview
 
 Separate processes for browser tabs to protect from bugs and crashes.
 
