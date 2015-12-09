@@ -28,7 +28,7 @@ Every renderer process has its own V8 instance.
 
 * __Single-process:__ In this model, both the browser and the rendering engine are run within a single OS process.
 
-Most rendered-inititated navigations within a tab do not yet lead to process swaps. If the user follows a link, submits a form, or is redirected by a script, Chromium will not attemp to switch renderer processes in the tab if the navigation is cross-site. It is only done when typing a URL in the location bar or following a bookmark. It is gonna change, see [https://www.chromium.org/developers/design-documents/site-isolation](Site Isolation project).
+Most rendered-inititated navigations within a tab do not yet lead to process swaps. If the user follows a link, submits a form, or is redirected by a script, Chromium will not attemp to switch renderer processes in the tab if the navigation is cross-site. It is only done when typing a URL in the location bar or following a bookmark. It is gonna change, see [Site Isolation project](https://www.chromium.org/developers/design-documents/site-isolation).
 
 Subframes are currently rendered in the same process as their parent page.
 
