@@ -44,12 +44,12 @@ If the `resource` was cached we will invoke `compileAndConsumeCache`, otherwise 
 Following the `compileAndCOnsume` path, a `V8::ScriptCompiler::Source` is created with the source code, the origin object and the cached data, and a jump to the real V8 engine is performed via `V8::ScriptCompiler:Compile(isolate->currentContext(), v8::ScriptCompiler:Source &source, kConsumeCodeCache)`.
 
 #### ScriptCompiler::Compile(Local<Context> context, Source *source, CopmileOptions compileOptions)
-[https://chromium.googlesource.com/external/v8/+/master/src/api.cc]
+https://chromium.googlesource.com/external/v8/+/master/src/api.cc
 
 This method will call `CompileUboundInternal` what basically creates a `SharedFunctionInfo`. In order to do this another call is done to `Compiler::CompileScript`.
 
 #### Compiler::CompileScript(...)
-[https://chromium.googlesource.com/external/v8/+/master/src/compiler.cc]
+https://chromium.googlesource.com/external/v8/+/master/src/compiler.cc
 
 This method has a lot of parameters, which basically are properties of the objects create along the way (source code, resource name, line and column offsets, cached data, options...).
 
