@@ -72,3 +72,8 @@ else
 ```
 
 And now we have the unoptimized native code for that script. Note that we have only followed one path flow, and not too deeply, but hopefully will be a good starting point.
+
+## References
+* https://developers.google.com/v8/embed
+* https://chromium.googlesource.com/v8/v8.git
+* https://chromium.googlesource.com/chromium/blink
