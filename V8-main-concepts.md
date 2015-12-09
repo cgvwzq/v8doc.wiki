@@ -29,5 +29,5 @@ Javascript `Object`'s reference in the heap managed by the v8 GC (Garbage Collec
 A handle scope is a container that holds lots of handles. When the handle `Scope`'s destructor is called all handles created within that scopes are removed from the stack.
 
 ## References
-https://developers.google.com/v8/embed
-https://chromium.googlesource.com/v8/v8.git
+* https://developers.google.com/v8/embed
+* https://chromium.googlesource.com/v8/v8.git
