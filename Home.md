@@ -1,4 +1,4 @@
-I will try to organize a bunch of information and resources that helps to ~~understand~~ start with V8. This is a WIP, so you are welcome to give any feedback/correct any error. Note that both Chromium and V8 are on working projects, and major changes could occur eventually making parts of this document irrelevant, though I will try to maintain it updated.
+I will try to organize a bunch of information and resources that helps me to ~~understand~~ start with V8. This is a **WIP**, so you are welcome to give any feedback or correct any error. Note that both Chromium and V8 are on working projects, and major changes could occur eventually making parts of this document irrelevant, though I will try to maintain it updated.
 
 ## Index 
 * [Chromium overview](https://github.com/cgvwzq/v8doc/wiki/Chromium-overview)
